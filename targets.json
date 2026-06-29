@@ -1,0 +1,32 @@
+[
+  {
+    "name": "JSONPlaceholder Posts",
+    "url": "https://jsonplaceholder.typicode.com/posts/1",
+    "method": "GET",
+    "expected_status": 200
+  },
+  {
+    "name": "GitHub API Root",
+    "url": "https://api.github.com",
+    "method": "GET",
+    "expected_status": 200
+  },
+  {
+    "name": "HTTPBin GET",
+    "url": "https://httpbin.org/get",
+    "method": "GET",
+    "expected_status": 200
+  },
+  {
+    "name": "JSONPlaceholder Users",
+    "url": "https://jsonplaceholder.typicode.com/users/1",
+    "method": "GET",
+    "expected_status": 200
+  },
+  {
+    "name": "Endpoint 404 Test",
+    "url": "https://jsonplaceholder.typicode.com/nonexistent",
+    "method": "GET",
+    "expected_status": 404
+  }
+]
